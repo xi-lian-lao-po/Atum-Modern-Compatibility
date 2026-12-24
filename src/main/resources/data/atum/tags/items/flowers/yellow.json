@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dandelion",
+    {
+      "id": "#forge:flowers/yellow",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/yellow",
+      "required": false
+    }
+  ]
+}

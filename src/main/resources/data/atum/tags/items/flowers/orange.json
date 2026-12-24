@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:orange_tulip",
+    {
+      "id": "#forge:flowers/orange",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/orange",
+      "required": false
+    }
+  ]
+}

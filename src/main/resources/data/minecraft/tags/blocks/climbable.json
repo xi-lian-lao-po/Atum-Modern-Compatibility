@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "atum:deadwood_scaffolding",
+    "atum:deadwood_ladder",
+    "atum:palm_scaffolding",
+    "atum:palm_ladder",
+    "atum:bone_ladder",
+    "atum:ophidian_tongue"
+  ]
+}

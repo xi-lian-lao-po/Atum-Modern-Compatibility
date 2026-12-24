@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:canyon",
+  "config": {
+    "probability": 0.018,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 13
+      },
+      "max_inclusive": {
+        "absolute": 63
+      }
+    },
+    "yScale": 3,
+    "lava_level": {
+      "above_bottom": 7
+    },
+    "replaceable": [
+      "atum:limestone",
+      "atum:limestone_cracked",
+      "atum:marl",
+      "atum:sand",
+      "atum:fertile_soil",
+      "atum:limestone_gravel",
+      "atum:alabaster",
+      "atum:porphyry"
+    ],
+    "vertical_rotation": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": -0.115,
+        "max_exclusive": 0.115
+      }
+    },
+    "shape": {
+      "distance_factor": {
+        "type": "minecraft:uniform",
+        "value": {
+          "min_inclusive": 0.76,
+          "max_exclusive": 1
+        }
+      },
+      "thickness": {
+        "type": "minecraft:uniform",
+        "value": {
+          "min_inclusive": 1.25,
+          "max_exclusive": 4.6
+        }
+      },
+      "width_smoothness": 3,
+      "horizontal_radius_factor": {
+        "type": "minecraft:uniform",
+        "value": {
+          "min_inclusive": 0.8,
+          "max_exclusive": 1
+        }
+      },
+      "vertical_radius_default_factor": 1,
+      "vertical_radius_center_factor": 0
+    }
+  }
+}

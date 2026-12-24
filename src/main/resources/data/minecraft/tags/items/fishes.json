@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "atum:fish_skeletal",
+    "atum:fish_forsaken",
+    "atum:fish_mummified",
+    "atum:fish_jeweled"
+  ]
+}

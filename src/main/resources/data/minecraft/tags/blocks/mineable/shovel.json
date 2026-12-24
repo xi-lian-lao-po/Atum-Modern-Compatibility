@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "atum:sand",
+    "atum:marl",
+    "atum:limestone_gravel",
+    "atum:sand_layer",
+    "atum:strange_sand_path",
+    "atum:fertile_soil_path",
+    "atum:fertile_soil",
+    "atum:fertile_soil_tilled"
+  ]
+}

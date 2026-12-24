@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blue_orchid",
+    {
+      "id": "#forge:flowers/light_blue",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/light_blue",
+      "required": false
+    }
+  ]
+}

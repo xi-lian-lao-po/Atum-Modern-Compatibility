@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:pink_tulip",
+    {
+      "id": "#forge:flowers/pink",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/pink",
+      "required": false
+    }
+  ]
+}

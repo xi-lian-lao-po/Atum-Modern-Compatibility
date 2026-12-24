@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "atum:wanderer_legs",
+    "atum:desert_legs_iron",
+    "atum:desert_legs_gold",
+    "atum:desert_legs_diamond",
+    "atum:mummy_legs",
+    "atum:legs_of_atem",
+    "atum:legs_of_ra"
+  ]
+}

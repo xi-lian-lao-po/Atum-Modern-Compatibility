@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "atum:stripped_deadwood_wood",
+    "atum:deadwood_wood",
+    "atum:stripped_deadwood_log",
+    "atum:deadwood_log"
+  ]
+}

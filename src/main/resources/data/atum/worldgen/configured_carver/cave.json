@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:cave",
+  "config": {
+    "probability": 0.16,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 8
+      },
+      "max_inclusive": {
+        "absolute": 84
+      }
+    },
+    "yScale": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 0.25,
+        "max_exclusive": 0.82
+      }
+    },
+    "lava_level": {
+      "above_bottom": 7
+    },
+    "replaceable": [
+      "atum:limestone",
+      "atum:limestone_cracked",
+      "atum:marl",
+      "atum:sand",
+      "atum:fertile_soil",
+      "atum:limestone_gravel",
+      "atum:alabaster",
+      "atum:porphyry"
+    ],
+    "horizontal_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 0.75,
+        "max_exclusive": 1.45
+      }
+    },
+    "vertical_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 0.72,
+        "max_exclusive": 1.22
+      }
+    },
+    "floor_level": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": -1,
+        "max_exclusive": -0.36
+      }
+    }
+  }
+}

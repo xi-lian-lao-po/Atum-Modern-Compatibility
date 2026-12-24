@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "atum:mineshaft_deadwood_surface",
+    "atum:mineshaft_limestone_surface"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:flowers/purple",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/purple",
+      "required": false
+    }
+  ]
+}

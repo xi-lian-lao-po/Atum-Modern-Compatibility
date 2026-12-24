@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wither_rose",
+    {
+      "id": "#forge:flowers/black",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/black",
+      "required": false
+    }
+  ]
+}

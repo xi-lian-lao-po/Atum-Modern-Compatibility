@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "atum:limestone_brick_cracked_brick",
+    "atum:limestone_brick_small",
+    "atum:limestone_brick_large",
+    "atum:limestone_brick_chiseled",
+    "atum:limestone_brick_carved",
+    "atum:limestone_brick_carved_door",
+    "atum:limestone_brick_cracked_brick_door",
+    "atum:limestone_brick_large_door",
+    "atum:limestone_brick_small_door",
+    "atum:limestone_brick_chiseled_door"
+  ]
+}

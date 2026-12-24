@@ -1,0 +1,59 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/baby_human_female",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/baby_human_male",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/nitwit_human_female",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/nitwit_human_male",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/unemployed_human_female",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/villagers/unemployed_human_male",
+        "processors": [],
+        "projection": "rigid"
+      }
+    }
+  ]
+}

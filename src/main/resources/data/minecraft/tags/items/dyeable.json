@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "atum:wanderer_helmet",
+    "atum:desert_helmet_iron",
+    "atum:desert_helmet_gold",
+    "atum:desert_helmet_diamond",
+    "atum:wanderer_chest",
+    "atum:desert_chest_iron",
+    "atum:desert_chest_gold",
+    "atum:desert_chest_diamond",
+    "atum:wanderer_legs",
+    "atum:desert_legs_iron",
+    "atum:desert_legs_gold",
+    "atum:desert_legs_diamond",
+    "atum:wanderer_boots",
+    "atum:desert_boots_iron",
+    "atum:desert_boots_gold",
+    "atum:desert_boots_diamond"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin1",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin10",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin11",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin12",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin13",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin14",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin15",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin16",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin17",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin2",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin3",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin4",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin5",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin6",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin7",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin8",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruins/ruin9",
+        "processors": [
+          {
+            "processor_type": "atum:temple",
+            "pyramid": false
+          }
+        ],
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "atum:nebu_ore",
+    "atum:nebu_block",
+    "atum:redstone_ore",
+    "atum:diamond_ore",
+    "atum:gold_ore",
+    "atum:emerald_ore"
+  ]
+}

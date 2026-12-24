@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:poppy",
+    "minecraft:red_tulip",
+    {
+      "id": "#forge:flowers/red",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/red",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lily_of_the_valley",
+    {
+      "id": "#forge:flowers/white",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/white",
+      "required": false
+    }
+  ]
+}

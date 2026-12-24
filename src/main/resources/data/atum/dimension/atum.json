@@ -1,0 +1,132 @@
+{
+  "type": "atum:atum",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "atum:atum",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "atum:oasis",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.4,
+            "continentalness": -0.38,
+            "erosion": 0.17,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:dead_oasis",
+          "parameters": {
+            "temperature": 0.42,
+            "humidity": -0.28,
+            "continentalness": -0.44,
+            "erosion": 0.15,
+            "depth": 0,
+            "weirdness": 0.12,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:dried_river",
+          "parameters": {
+            "temperature": -0.06,
+            "humidity": -0.08,
+            "continentalness": -0.22,
+            "erosion": 0.44,
+            "depth": 0,
+            "weirdness": -0.12,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:sand_plains",
+          "parameters": {
+            "temperature": 0.05,
+            "humidity": -0.12,
+            "continentalness": 0.0,
+            "erosion": 0.1,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:sand_dunes",
+          "parameters": {
+            "temperature": 0.42,
+            "humidity": -0.3,
+            "continentalness": 0.14,
+            "erosion": 0.05,
+            "depth": 0,
+            "weirdness": 0.18,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:sand_hills",
+          "parameters": {
+            "temperature": 0.15,
+            "humidity": -0.22,
+            "continentalness": 0.26,
+            "erosion": -0.28,
+            "depth": 0,
+            "weirdness": -0.2,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:sparse_woods",
+          "parameters": {
+            "temperature": 0.05,
+            "humidity": 0.24,
+            "continentalness": 0.1,
+            "erosion": 0.1,
+            "depth": 0,
+            "weirdness": -0.15,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:dense_woods",
+          "parameters": {
+            "temperature": -0.24,
+            "humidity": 0.52,
+            "continentalness": 0.04,
+            "erosion": 0.05,
+            "depth": 0,
+            "weirdness": 0.18,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:limestone_crags",
+          "parameters": {
+            "temperature": -0.35,
+            "humidity": -0.12,
+            "continentalness": 0.26,
+            "erosion": -0.12,
+            "depth": 0,
+            "weirdness": 0.18,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "atum:limestone_mountains",
+          "parameters": {
+            "temperature": -0.08,
+            "humidity": 0.05,
+            "continentalness": 0.58,
+            "erosion": -0.4,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  }
+}

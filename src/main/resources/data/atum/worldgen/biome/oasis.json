@@ -1,0 +1,169 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.25,
+  "downfall": 0.4,
+  "effects": {
+    "sky_color": 7981292,
+    "fog_color": 14215380,
+    "grass_color": 8760646,
+    "foliage_color": 8760646,
+    "water_color": 3317422,
+    "water_fog_color": 1398885
+  },
+  "carvers": {
+    "air": [
+      "atum:cave",
+      "atum:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "atum:spring_pool"
+    ],
+    [],
+    [
+      "atum:limestone_dungeon"
+    ],
+    [],
+    [],
+    [
+      "atum:vein_alabaster",
+      "atum:vein_porphyry",
+      "atum:vein_marl",
+      "atum:vein_limestone_gravel",
+      "atum:vein_khnumite_raw",
+      "atum:vein_sand",
+      "atum:vein_coal_ore",
+      "atum:vein_iron_ore",
+      "atum:vein_gold_ore",
+      "atum:vein_redstone_ore",
+      "atum:vein_diamond_ore",
+      "atum:vein_lapis_ore",
+      "atum:vein_emerald_ore",
+      "atum:vein_bone_ore",
+      "atum:vein_nebu_ore",
+      "atum:vein_relic_ore",
+      "atum:burrow"
+    ],
+    [],
+    [],
+    [
+      "atum:palm_tree_oasis",
+      "atum:oasis_grass_oasis",
+      "atum:shrub_oasis",
+      "atum:papyrus_oasis",
+      "atum:weed_oasis"
+    ],
+    []
+  ],
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "atum:mummy",
+        "weight": 50,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "atum:barbarian",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:brigand",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:nomad",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:assassin",
+        "weight": 2,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "atum:sergeant",
+        "weight": 3,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "atum:stoneguard",
+        "weight": 9,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:forsaken",
+        "weight": 26,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "atum:wraith",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:bonestorm",
+        "weight": 9,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "atum:tarantula",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "atum:scarab",
+        "weight": 9,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "atum:camel",
+        "weight": 9,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "atum:desert_rabbit",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "atum:desert_wolf",
+        "weight": 4,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "atum:quail",
+        "weight": 10,
+        "minCount": 2,
+        "maxCount": 6
+      },
+      {
+        "type": "atum:serval",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  }
+}

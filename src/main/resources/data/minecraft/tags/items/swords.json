@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "atum:iron_dagger",
+    "atum:dagger_poison",
+    "atum:iron_scimitar",
+    "atum:iron_greatsword",
+    "atum:iron_club",
+    "atum:iron_khopesh",
+    "atum:limestone_sword",
+    "atum:stoneguard_sword",
+    "atum:stoneguard_greatsword",
+    "atum:stoneguard_khopesh",
+    "atum:stoneguard_club",
+    "atum:anputs_hunger",
+    "atum:anubis_wrath",
+    "atum:atems_will",
+    "atum:nepthys_banishing",
+    "atum:nuits_ire",
+    "atum:nuits_quarter",
+    "atum:seths_sting"
+  ]
+}

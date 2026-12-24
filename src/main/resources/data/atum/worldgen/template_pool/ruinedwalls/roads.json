@@ -1,0 +1,23 @@
+{
+  "fallback": "atum:ruinedwalls/terminators",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruinedwalls/roads/road1",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:ruinedwalls/roads/road2",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    }
+  ]
+}

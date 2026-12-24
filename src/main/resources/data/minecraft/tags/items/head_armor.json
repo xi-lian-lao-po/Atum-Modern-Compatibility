@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "atum:wanderer_helmet",
+    "atum:desert_helmet_iron",
+    "atum:desert_helmet_gold",
+    "atum:desert_helmet_diamond",
+    "atum:mummy_helmet",
+    "atum:eyes_of_atem",
+    "atum:halo_of_ra"
+  ]
+}

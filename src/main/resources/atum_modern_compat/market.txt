@@ -1,0 +1,155 @@
+alchemist 1 buy 3 32 16 2 0.05 - 0 minecraft:rotten_flesh
+alchemist 1 sell 3 2 12 1 0.05 - 0 minecraft:redstone
+alchemist 2 buy 3 3 12 2 0.05 - 0 minecraft:gold_ingot
+alchemist 2 sell 3 1 12 5 0.05 - 0 minecraft:lapis_lazuli
+alchemist 2 sell 15 1 12 2 0.05 - 0 atum:efreet_heart
+alchemist 3 buy 3 2 12 20 0.05 - 0 minecraft:rabbit_foot
+alchemist 3 sell 12 1 12 10 0.05 - 0 minecraft:glowstone_dust
+alchemist 4 buy 3 2 12 30 0.05 - 0 minecraft:scute
+alchemist 4 buy 3 9 12 30 0.05 - 0 minecraft:glass_bottle
+alchemist 4 sell 15 1 12 15 0.05 - 0 minecraft:ender_pearl
+alchemist 5 buy 4 22 12 30 0.05 - 0 atum:anputs_fingers_spores
+alchemist 5 sell 9 1 12 30 0.05 - 0 minecraft:experience_bottle
+armorer 1 buy 3 15 16 2 0.05 - 0 minecraft:coal
+armorer 1 sell 12 1 12 1 0.2 - 0 atum:desert_boots_iron
+armorer 1 sell 15 1 12 1 0.2 - 0 atum:desert_helmet_iron
+armorer 1 sell 21 1 12 1 0.2 - 0 atum:desert_legs_iron
+armorer 1 sell 27 1 12 1 0.2 - 0 atum:desert_chest_iron
+armorer 2 buy 3 4 12 10 0.05 - 0 minecraft:iron_ingot
+armorer 2 enchant 3 1 12 5 0.2 - 0 atum:desert_boots_iron
+armorer 2 enchant 9 1 12 5 0.2 - 0 atum:desert_legs_iron
+armorer 2 sell 54 1 12 5 0.2 - 0 minecraft:bell
+armorer 3 buy 3 1 12 20 0.05 - 0 minecraft:lava_bucket
+armorer 3 enchant 3 1 12 10 0.2 - 0 atum:desert_helmet_iron
+armorer 3 enchant 12 1 12 10 0.2 - 0 atum:desert_chest_iron
+armorer 3 sell 15 1 12 10 0.2 - 0 atum:brigand_shield
+armorer 4 buy 5 1 12 20 0.05 - 0 minecraft:diamond
+armorer 4 enchant 11 1 3 15 0.2 - 0 atum:desert_boots_diamond
+armorer 4 enchant 17 1 3 15 0.2 - 0 atum:desert_legs_diamond
+armorer 5 enchant 11 1 3 30 0.2 - 0 atum:desert_helmet_diamond
+armorer 5 enchant 20 1 3 30 0.2 - 0 atum:desert_chest_diamond
+butcher 1 buy 3 4 16 2 0.05 - 0 minecraft:rabbit
+butcher 1 buy 3 14 16 2 0.05 - 0 atum:quail
+butcher 1 sell 3 1 12 1 0.05 - 0 minecraft:rabbit_stew
+butcher 2 buy 3 15 16 2 0.05 - 0 minecraft:coal
+butcher 2 sell 3 8 16 5 0.05 - 0 atum:quail_cooked
+butcher 3 buy 3 10 16 20 0.05 - 0 atum:camel
+butcher 3 sell 3 3 12 10 0.05 - 0 atum:camel_cooked
+butcher 4 buy 3 10 12 30 0.05 - 0 minecraft:dried_kelp_block
+butcher 5 buy 3 10 12 30 0.05 - 0 minecraft:sweet_berries
+cartographer 1 buy 21 1 12 5 0.05 - 0 minecraft:map
+cartographer 1 sell 3 24 16 2 0.05 - 0 minecraft:paper
+cartographer 2 buy 3 11 16 10 0.05 - 0 atum:crystal_glass_pane
+cartographer 3 buy 3 1 12 20 0.05 - 0 minecraft:compass
+cartographer 3 map 13 1 12 15 0.2 minecraft:compass 1 minecraft:filled_map
+cartographer 4 sell 9 1 12 15 0.05 - 0 minecraft:black_banner minecraft:blue_banner minecraft:brown_banner minecraft:cyan_banner minecraft:gray_banner minecraft:green_banner minecraft:light_blue_banner minecraft:light_gray_banner minecraft:lime_banner minecraft:magenta_banner minecraft:orange_banner minecraft:pink_banner minecraft:purple_banner minecraft:red_banner minecraft:white_banner minecraft:yellow_banner
+cartographer 4 sell 21 1 12 15 0.05 - 0 minecraft:item_frame
+cartographer 5 sell 3 1 12 30 0.05 - 0 minecraft:globe_banner_pattern
+farmer 1 buy 3 20 16 2 0.05 - 0 atum:emmer
+farmer 1 buy 3 22 16 2 0.05 - 0 atum:date
+farmer 1 buy 3 26 16 2 0.05 - 0 atum:flax
+farmer 1 sell 3 6 16 1 0.05 - 0 atum:emmer_bread
+farmer 2 buy 3 6 12 10 0.05 - 0 minecraft:pumpkin
+farmer 2 sell 3 4 12 5 0.05 - 0 minecraft:pumpkin_pie
+farmer 2 sell 3 4 16 5 0.05 - 0 atum:date
+farmer 3 buy 3 4 12 20 0.05 - 0 minecraft:melon
+farmer 3 sell 9 18 12 10 0.05 - 0 minecraft:cookie
+farmer 4 sell 3 1 12 15 0.05 - 0 minecraft:cake
+farmer 4 stew 3 7 12 15 0.05 - 0 minecraft:saturation
+farmer 4 stew 3 100 12 15 0.05 - 0 minecraft:night_vision
+farmer 4 stew 3 120 12 15 0.05 - 0 minecraft:blindness
+farmer 4 stew 3 140 12 15 0.05 - 0 minecraft:weakness
+farmer 4 stew 3 160 12 15 0.05 - 0 minecraft:jump_boost
+farmer 4 stew 3 280 12 15 0.05 - 0 minecraft:poison
+farmer 5 sell 9 3 12 30 0.05 - 0 atum:golden_date
+farmer 5 sell 12 3 12 30 0.05 - 0 atum:glistering_date
+fletcher 1 buy 3 32 16 2 0.05 - 0 atum:deadwood_stick atum:palm_stick
+fletcher 1 sell 3 10 12 1 0.05 atum:limestone_gravel 10 minecraft:flint
+fletcher 1 sell 3 16 12 1 0.05 - 0 minecraft:arrow
+fletcher 2 buy 3 26 12 10 0.05 - 0 minecraft:flint
+fletcher 2 sell 6 1 12 5 0.05 - 0 atum:short_bow
+fletcher 3 buy 3 14 16 20 0.05 - 0 minecraft:string
+fletcher 3 sell 9 1 12 10 0.05 - 0 minecraft:crossbow
+fletcher 4 buy 3 24 16 30 0.05 - 0 minecraft:feather
+fletcher 4 enchant 5 1 3 15 0.05 - 0 atum:short_bow
+fletcher 5 buy 3 8 12 30 0.05 - 0 minecraft:tripwire_hook
+fletcher 5 enchant 5 1 3 15 0.05 - 0 minecraft:crossbow
+fletcher 5 potion 6 5 12 30 0.05 minecraft:arrow 5 minecraft:tipped_arrow
+glassblower 1 buy 3 18 16 2 0.05 - 0 atum:crystal_glass atum:deadwood_framed_crystal_glass atum:palm_framed_crystal_glass
+glassblower 1 sell 3 64 12 1 0.05 - 0 atum:sand
+glassblower 2 buy 3 12 16 10 0.05 - 0 minecraft:black_dye minecraft:gray_dye minecraft:light_blue_dye minecraft:lime_dye minecraft:white_dye
+glassblower 2 sell 1 2 16 5 0.05 - 0 atum:black_stained_crystal_glass atum:blue_stained_crystal_glass atum:brown_stained_crystal_glass atum:cyan_stained_crystal_glass atum:gray_stained_crystal_glass atum:green_stained_crystal_glass atum:light_blue_stained_crystal_glass atum:light_gray_stained_crystal_glass atum:lime_stained_crystal_glass atum:magenta_stained_crystal_glass atum:orange_stained_crystal_glass atum:pink_stained_crystal_glass atum:purple_stained_crystal_glass atum:red_stained_crystal_glass atum:white_stained_crystal_glass atum:yellow_stained_crystal_glass
+glassblower 2 sell 1 3 16 5 0.05 - 0 atum:black_stained_crystal_glass_pane atum:blue_stained_crystal_glass_pane atum:brown_stained_crystal_glass_pane atum:cyan_stained_crystal_glass_pane atum:gray_stained_crystal_glass_pane atum:green_stained_crystal_glass_pane atum:light_blue_stained_crystal_glass_pane atum:light_gray_stained_crystal_glass_pane atum:lime_stained_crystal_glass_pane atum:magenta_stained_crystal_glass_pane atum:orange_stained_crystal_glass_pane atum:pink_stained_crystal_glass_pane atum:purple_stained_crystal_glass_pane atum:red_stained_crystal_glass_pane atum:white_stained_crystal_glass_pane atum:yellow_stained_crystal_glass_pane
+glassblower 3 buy 1 2 12 10 0.05 - 0 atum:red_stained_deadwood_framed_crystal_glass atum:red_stained_palm_framed_crystal_glass atum:white_stained_deadwood_framed_crystal_glass atum:white_stained_palm_framed_crystal_glass atum:yellow_stained_deadwood_framed_crystal_glass atum:yellow_stained_palm_framed_crystal_glass
+glassblower 3 buy 3 12 16 20 0.05 - 0 minecraft:light_gray_dye minecraft:orange_dye minecraft:pink_dye minecraft:red_dye minecraft:yellow_dye
+glassblower 3 sell 2 1 12 10 0.05 - 0 atum:black_stained_deadwood_framed_crystal_glass atum:black_stained_palm_framed_crystal_glass atum:blue_stained_deadwood_framed_crystal_glass atum:blue_stained_palm_framed_crystal_glass atum:brown_stained_deadwood_framed_crystal_glass atum:brown_stained_palm_framed_crystal_glass atum:cyan_stained_deadwood_framed_crystal_glass atum:cyan_stained_palm_framed_crystal_glass atum:gray_stained_deadwood_framed_crystal_glass atum:gray_stained_palm_framed_crystal_glass atum:green_stained_deadwood_framed_crystal_glass atum:green_stained_palm_framed_crystal_glass atum:light_blue_stained_deadwood_framed_crystal_glass atum:light_blue_stained_palm_framed_crystal_glass atum:light_gray_stained_deadwood_framed_crystal_glass atum:light_gray_stained_palm_framed_crystal_glass atum:lime_stained_deadwood_framed_crystal_glass atum:lime_stained_palm_framed_crystal_glass atum:magenta_stained_deadwood_framed_crystal_glass atum:magenta_stained_palm_framed_crystal_glass atum:orange_stained_deadwood_framed_crystal_glass atum:orange_stained_palm_framed_crystal_glass atum:pink_stained_deadwood_framed_crystal_glass atum:pink_stained_palm_framed_crystal_glass atum:purple_stained_deadwood_framed_crystal_glass atum:purple_stained_palm_framed_crystal_glass
+glassblower 4 buy 3 12 16 30 0.05 - 0 minecraft:blue_dye minecraft:brown_dye minecraft:cyan_dye minecraft:green_dye minecraft:magenta_dye minecraft:purple_dye
+glassblower 4 sell 3 1 12 15 0.05 - 0 atum:black_stained_deadwood_framed_crystal_glass_pane atum:black_stained_palm_framed_crystal_glass_pane atum:blue_stained_deadwood_framed_crystal_glass_pane atum:blue_stained_palm_framed_crystal_glass_pane atum:brown_stained_deadwood_framed_crystal_glass_pane atum:brown_stained_palm_framed_crystal_glass_pane atum:cyan_stained_deadwood_framed_crystal_glass_pane atum:cyan_stained_palm_framed_crystal_glass_pane atum:gray_stained_deadwood_framed_crystal_glass_pane atum:gray_stained_palm_framed_crystal_glass_pane atum:green_stained_deadwood_framed_crystal_glass_pane atum:green_stained_palm_framed_crystal_glass_pane atum:light_blue_stained_deadwood_framed_crystal_glass_pane atum:light_blue_stained_palm_framed_crystal_glass_pane atum:light_gray_stained_deadwood_framed_crystal_glass_pane atum:light_gray_stained_palm_framed_crystal_glass_pane atum:lime_stained_deadwood_framed_crystal_glass_pane atum:lime_stained_palm_framed_crystal_glass_pane atum:magenta_stained_deadwood_framed_crystal_glass_pane atum:magenta_stained_palm_framed_crystal_glass_pane atum:orange_stained_deadwood_framed_crystal_glass_pane atum:orange_stained_palm_framed_crystal_glass_pane atum:pink_stained_deadwood_framed_crystal_glass_pane atum:pink_stained_palm_framed_crystal_glass_pane atum:purple_stained_deadwood_framed_crystal_glass_pane atum:purple_stained_palm_framed_crystal_glass_pane atum:red_stained_deadwood_framed_crystal_glass_pane atum:red_stained_palm_framed_crystal_glass_pane atum:white_stained_palm_framed_crystal_glass_pane atum:white_stained_palm_framed_crystal_glass_pane atum:yellow_stained_deadwood_framed_crystal_glass_pane atum:yellow_stained_palm_framed_crystal_glass_pane
+glassblower 5 sell 24 1 12 30 0.05 - 0 atum:glassblower_furnace
+hunter 1 buy 1 6 16 2 0.05 - 0 minecraft:leather
+hunter 1 dye 9 1 12 1 0.2 - 0 atum:wanderer_legs
+hunter 1 dye 21 1 12 1 0.2 - 0 atum:wanderer_chest
+hunter 2 buy 1 26 12 10 0.05 - 0 minecraft:flint
+hunter 2 dye 12 1 12 5 0.2 - 0 atum:wanderer_boots
+hunter 2 dye 15 1 12 5 0.2 - 0 atum:wanderer_helmet
+hunter 3 buy 1 9 12 20 0.05 - 0 minecraft:rabbit_hide
+hunter 3 dye 21 1 12 1 0.2 - 0 atum:wanderer_chest
+hunter 4 buy 2 4 12 30 0.05 - 0 minecraft:scute
+hunter 4 dye 18 1 12 15 0.2 - 0 atum:camel_iron_armor
+hunter 5 dye 18 1 12 30 0.2 - 0 atum:wanderer_helmet
+hunter 5 sell 18 1 12 30 0.2 - 0 minecraft:saddle
+librarian 1 book 0 1 12 1 0.2 minecraft:book 1 minecraft:enchanted_book
+librarian 1 buy 3 24 16 2 0.05 - 0 minecraft:paper
+librarian 1 sell 27 1 12 1 0.05 - 0 minecraft:bookshelf
+librarian 2 book 0 1 12 5 0.2 minecraft:book 1 minecraft:enchanted_book
+librarian 2 buy 3 4 12 10 0.05 - 0 minecraft:book
+librarian 2 sell 10 1 12 5 0.05 - 0 atum:nebu_lantern
+librarian 3 book 0 1 12 10 0.2 minecraft:book 1 minecraft:enchanted_book
+librarian 3 buy 3 5 12 20 0.05 - 0 minecraft:ink_sac
+librarian 3 sell 3 4 12 10 0.05 - 0 atum:crystal_glass
+librarian 4 book 0 1 12 15 0.2 minecraft:book 1 minecraft:enchanted_book
+librarian 4 buy 3 2 12 30 0.05 - 0 minecraft:writable_book
+librarian 4 sell 12 1 12 15 0.05 - 0 minecraft:compass
+librarian 4 sell 15 1 12 15 0.05 - 0 minecraft:clock
+librarian 5 sell 36 1 12 30 0.05 - 0 minecraft:name_tag
+mason 1 buy 3 10 16 2 0.05 - 0 minecraft:clay_ball
+mason 1 sell 3 10 16 1 0.05 - 0 minecraft:brick
+mason 2 buy 3 20 16 10 0.05 - 0 minecraft:stone
+mason 2 sell 3 4 16 5 0.05 - 0 minecraft:chiseled_stone_bricks
+mason 3 buy 3 16 16 20 0.05 - 0 minecraft:andesite minecraft:diorite minecraft:granite
+mason 3 sell 3 4 16 10 0.05 - 0 atum:alabaster_brick_polished atum:porphyry_brick_polished
+mason 4 buy 3 12 12 30 0.05 - 0 minecraft:quartz
+mason 4 sell 3 1 12 15 0.05 - 0 minecraft:black_glazed_terracotta minecraft:black_terracotta minecraft:blue_glazed_terracotta minecraft:blue_terracotta minecraft:brown_glazed_terracotta minecraft:brown_terracotta minecraft:cyan_glazed_terracotta minecraft:cyan_terracotta minecraft:gray_glazed_terracotta minecraft:gray_terracotta minecraft:green_glazed_terracotta minecraft:green_terracotta minecraft:light_blue_glazed_terracotta minecraft:light_blue_terracotta minecraft:light_gray_glazed_terracotta minecraft:light_gray_terracotta minecraft:lime_glazed_terracotta minecraft:lime_terracotta minecraft:magenta_glazed_terracotta minecraft:magenta_terracotta minecraft:orange_glazed_terracotta minecraft:orange_terracotta minecraft:pink_glazed_terracotta minecraft:pink_terracotta minecraft:purple_glazed_terracotta minecraft:purple_terracotta minecraft:red_glazed_terracotta minecraft:red_terracotta minecraft:white_glazed_terracotta minecraft:white_terracotta minecraft:yellow_glazed_terracotta minecraft:yellow_terracotta
+mason 5 sell 3 1 12 30 0.05 - 0 minecraft:quartz_block minecraft:quartz_pillar
+tailor 1 buy 3 18 16 2 0.05 - 0 atum:linen_black atum:linen_brown atum:linen_gray atum:linen_white
+tailor 1 sell 6 1 12 1 0.05 - 0 minecraft:shears
+tailor 2 buy 3 12 16 10 0.05 - 0 minecraft:black_dye minecraft:gray_dye minecraft:light_blue_dye minecraft:lime_dye minecraft:white_dye
+tailor 2 sell 3 1 16 5 0.05 - 0 atum:linen_black atum:linen_blue atum:linen_brown atum:linen_cyan atum:linen_gray atum:linen_green atum:linen_light_blue atum:linen_light_gray atum:linen_lime atum:linen_magenta atum:linen_orange atum:linen_pink atum:linen_purple atum:linen_red atum:linen_white atum:linen_yellow
+tailor 2 sell 3 4 16 5 0.05 - 0 atum:linen_carpet_black atum:linen_carpet_blue atum:linen_carpet_brown atum:linen_carpet_cyan atum:linen_carpet_gray atum:linen_carpet_green atum:linen_carpet_light_blue atum:linen_carpet_light_gray atum:linen_carpet_lime atum:linen_carpet_magenta atum:linen_carpet_orange atum:linen_carpet_pink atum:linen_carpet_purple atum:linen_carpet_red atum:linen_carpet_white atum:linen_carpet_yellow
+tailor 3 buy 3 12 16 20 0.05 - 0 minecraft:light_gray_dye minecraft:orange_dye minecraft:pink_dye minecraft:red_dye minecraft:yellow_dye
+tailor 3 sell 9 1 12 10 0.05 - 0 minecraft:black_bed minecraft:blue_bed minecraft:brown_bed minecraft:cyan_bed minecraft:gray_bed minecraft:green_bed minecraft:light_blue_bed minecraft:light_gray_bed minecraft:lime_bed minecraft:magenta_bed minecraft:orange_bed minecraft:pink_bed minecraft:purple_bed minecraft:red_bed minecraft:white_bed minecraft:yellow_bed
+tailor 4 buy 3 12 16 30 0.05 - 0 minecraft:blue_dye minecraft:brown_dye minecraft:cyan_dye minecraft:green_dye minecraft:magenta_dye minecraft:purple_dye
+tailor 4 sell 9 1 12 15 0.05 - 0 minecraft:black_banner minecraft:blue_banner minecraft:brown_banner minecraft:cyan_banner minecraft:gray_banner minecraft:green_banner minecraft:light_blue_banner minecraft:light_gray_banner minecraft:lime_banner minecraft:magenta_banner minecraft:orange_banner minecraft:pink_banner minecraft:purple_banner minecraft:red_banner minecraft:white_banner minecraft:yellow_banner
+tailor 5 sell 6 3 12 30 0.05 - 0 minecraft:painting
+toolsmith 1 buy 3 15 16 2 0.05 - 0 minecraft:coal
+toolsmith 1 sell 3 1 12 1 0.2 - 0 atum:limestone_axe atum:limestone_hoe atum:limestone_pickaxe atum:limestone_shovel
+toolsmith 2 buy 3 4 12 10 0.05 - 0 minecraft:iron_ingot
+toolsmith 2 sell 60 1 12 5 0.2 - 0 minecraft:bell
+toolsmith 3 buy 3 30 12 20 0.05 - 0 minecraft:flint
+toolsmith 3 enchant 2 1 3 10 0.2 - 0 minecraft:iron_axe
+toolsmith 3 enchant 3 1 3 10 0.2 - 0 minecraft:iron_shovel
+toolsmith 3 enchant 4 1 3 10 0.2 - 0 minecraft:iron_pickaxe
+toolsmith 3 sell 12 1 3 10 0.2 - 0 minecraft:diamond_hoe
+toolsmith 4 buy 6 1 12 30 0.05 - 0 minecraft:diamond
+toolsmith 4 enchant 8 1 3 15 0.2 - 0 minecraft:diamond_shovel
+toolsmith 4 enchant 15 1 3 15 0.2 - 0 minecraft:diamond_axe
+toolsmith 5 enchant 16 1 3 30 0.2 - 0 minecraft:diamond_pickaxe
+weaponsmith 1 buy 3 15 16 2 0.05 - 0 minecraft:coal
+weaponsmith 1 sell 3 1 12 1 0.2 - 0 minecraft:iron_axe
+weaponsmith 2 buy 3 4 12 10 0.05 - 0 minecraft:iron_ingot
+weaponsmith 2 enchant 14 1 3 1 0.05 - 0 minecraft:iron_sword
+weaponsmith 3 buy 3 24 12 20 0.05 - 0 minecraft:flint
+weaponsmith 3 sell 60 1 12 5 0.2 - 0 minecraft:bell
+weaponsmith 4 buy 6 1 12 30 0.05 - 0 minecraft:diamond
+weaponsmith 4 enchant 15 1 3 15 0.2 - 0 minecraft:diamond_axe
+weaponsmith 5 enchant 12 1 3 30 0.2 - 0 minecraft:diamond_sword

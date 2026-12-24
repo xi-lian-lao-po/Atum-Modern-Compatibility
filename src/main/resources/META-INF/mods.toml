@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="atum_modern_compat"
+version="${mod_version}"
+displayName="Atum Modern Compatibility (Unofficial)"
+authors="HP"
+description='''Independent Forge 1.20.1 compatibility add-on. Requires the unmodified Atum-1.16.5-2.2.12.jar in mods on both sides. Install Curios for accessory slots.'''
+
+[[dependencies.atum_modern_compat]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.atum_modern_compat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,)"
+ordering="NONE"
+side="BOTH"

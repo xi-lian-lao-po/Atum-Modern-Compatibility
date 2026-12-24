@@ -1,0 +1,8 @@
+{
+  "feature": "atum:drift",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "atum:palm_door",
+    "atum:deadwood_door",
+    "atum:limestone_door",
+    "atum:limestone_cracked_door",
+    "atum:limestone_brick_carved_door",
+    "atum:limestone_brick_cracked_brick_door",
+    "atum:limestone_brick_large_door",
+    "atum:limestone_brick_small_door",
+    "atum:limestone_brick_chiseled_door"
+  ]
+}

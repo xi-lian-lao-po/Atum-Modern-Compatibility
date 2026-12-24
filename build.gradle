@@ -1,0 +1,66 @@
+buildscript {
+    repositories { maven { url = 'https://maven.minecraftforge.net/' } }
+    dependencies { classpath 'org.spongepowered:mixingradle:0.7.38' }
+}
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+apply plugin: 'org.spongepowered.mixin'
+mixin {
+    add sourceSets.main, 'atum_modern_compat.refmap.json'
+}
+group = 'com.hp.sandbound'
+version = project.mod_version
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+    mappings channel: 'official', version: project.minecraft_version
+}
+
+repositories {
+    maven { url = 'https://maven.theillusivec4.top/' }
+}
+dependencies {
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    if (findProperty('curiosJar')) {
+        compileOnly files(property('curiosJar'))
+    } else {
+        compileOnly fg.deobf('top.theillusivec4.curios:curios-forge:5.14.1+1.20.1:api')
+    }
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+// 定位器由服务层加载。游戏层只编译引用它，不打包第二份相同的类。
+sourceSets {
+    bootstrap { compileClasspath = configurations.compileClasspath }
+    main { compileClasspath += sourceSets.bootstrap.output }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.compilerArgs += ['-Xmaxerrs','3000'] }
+tasks.named('processResources') {
+    inputs.property('mod_version', project.mod_version)
+    filesMatching('META-INF/mods.toml') { expand(mod_version: project.mod_version) }
+}
+
+tasks.named('jar', Jar) {
+    manifest { attributes('MixinConfigs': 'atum_modern_compat.mixins.json') }
+    archiveBaseName = 'atum-game'
+    destinationDirectory = layout.buildDirectory.dir('internal')
+    finalizedBy 'reobfJar'
+}
+
+// 必须通过实际服务发现入口加载。仅把内层模组加入开发类路径无法测试旧包排除。
+tasks.register('compatJar', Jar) {
+    dependsOn 'reobfJar', 'bootstrapClasses'
+    archiveBaseName = "${mod_id}-${minecraft_version}-forge"
+    manifest { attributes('Automatic-Module-Name': 'com.hp.atumloader') }
+    from sourceSets.bootstrap.output
+    from(tasks.named('jar').flatMap { it.archiveFile }) {
+        into 'META-INF/atum'
+        rename { 'atum-game.jar' }
+    }
+}
+tasks.named('assemble') { dependsOn 'compatJar' }

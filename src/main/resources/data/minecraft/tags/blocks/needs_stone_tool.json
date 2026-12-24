@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "atum:iron_ore",
+    "atum:lapis_ore",
+    "atum:bone_ore",
+    "atum:relic_ore"
+  ]
+}

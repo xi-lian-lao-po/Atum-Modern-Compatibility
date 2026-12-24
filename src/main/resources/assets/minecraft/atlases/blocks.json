@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "atum:entity/chest/limestone_chest"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "atum:entity/chest/sarcophagus"
+    }
+  ]
+}

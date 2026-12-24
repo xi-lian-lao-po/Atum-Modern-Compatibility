@@ -1,0 +1,23 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/animals/alpha_desert_wolf",
+        "processors": [],
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/animals/desert_wolf",
+        "processors": [],
+        "projection": "rigid"
+      }
+    }
+  ]
+}

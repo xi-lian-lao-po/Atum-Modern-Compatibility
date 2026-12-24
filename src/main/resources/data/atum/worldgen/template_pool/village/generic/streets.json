@@ -1,0 +1,50 @@
+{
+  "fallback": "atum:village/generic/terminators",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/streets/fourway_1",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/streets/straight_1",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/streets/threeway_1",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/streets/turn_1",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "atum:village/generic/streets/turn_2",
+        "processors": [],
+        "projection": "terrain_matching"
+      }
+    }
+  ]
+}

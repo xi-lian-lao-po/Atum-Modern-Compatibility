@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "atum:girafi_tomb",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 72,
+    "separation": 24,
+    "salt": 4871485
+  }
+}

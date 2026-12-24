@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:allium",
+    {
+      "id": "#forge:flowers/magenta",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/magenta",
+      "required": false
+    }
+  ]
+}

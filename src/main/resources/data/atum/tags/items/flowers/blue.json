@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cornflower",
+    {
+      "id": "#forge:flowers/blue",
+      "required": false
+    },
+    {
+      "id": "#forge:flowers/blue",
+      "required": false
+    }
+  ]
+}
