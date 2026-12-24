@@ -33,12 +33,6 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 }
 
-// 定位器由服务层加载。游戏层只编译引用它，不打包第二份相同的类。
-sourceSets {
-    bootstrap { compileClasspath = configurations.compileClasspath }
-    main { compileClasspath += sourceSets.bootstrap.output }
-}
-
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.compilerArgs += ['-Xmaxerrs','3000'] }
 tasks.named('processResources') {
     inputs.property('mod_version', project.mod_version)
@@ -52,15 +46,31 @@ tasks.named('jar', Jar) {
     finalizedBy 'reobfJar'
 }
 
-// 必须通过实际服务发现入口加载。仅把内层模组加入开发类路径无法测试旧包排除。
-tasks.register('compatJar', Jar) {
-    dependsOn 'reobfJar', 'bootstrapClasses'
-    archiveBaseName = "${mod_id}-${minecraft_version}-forge"
-    manifest { attributes('Automatic-Module-Name': 'com.hp.atumloader') }
-    from sourceSets.bootstrap.output
-    from(tasks.named('jar').flatMap { it.archiveFile }) {
-        into 'META-INF/atum'
-        rename { 'atum-game.jar' }
+// 使用 HPSlib 1.10.0 随附的构建工具，发行包包含独立的发现服务与资源读取接口。
+def hpsSdk = file(providers.gradleProperty('hpslibDir').orElse('../../../../HPSlib/1201-forge-HPSlib').get())
+def hpsScript = new File(hpsSdk, 'dependency-bootstrap.gradle')
+if (!hpsScript.isFile()) {
+    throw new GradleException('请用 -PhpslibDir 指定 HPSlib 1.10.0 Forge 1.20.1 构建工具目录，详见 README.md')
+}
+apply from: hpsScript
+hpsModExclusion(
+        target: 'atum',
+        marker: 'com/teammetallurgy/atum/Atum.class',
+        sha256: 'b06ef313f1759c04a28587ceecf8c6d838ac079be55b1a89ad9aa8a58907079f'
+)
+
+// 原包缺失必须报错。只注册一处定位器，校验后委托 HPSlib 扫描。
+sourceSets.hpsBootstrap.java.srcDir 'src/bootstrap/java'
+tasks.named('processHpsBootstrapResources') {
+    filesMatching('META-INF/services/net.minecraftforge.forgespi.locating.IModLocator') {
+        filter { String line ->
+            if (line != "org.hp.hpslib.bootstrap.addon_${mod_id}.ArchiveLocator") {
+                throw new GradleException('请核对 HPSlib 1.10.0 发现服务入口')
+            }
+            'com.hp.atumloader.AtumLocator'
+        }
     }
 }
-tasks.named('assemble') { dependsOn 'compatJar' }
+
+// 保留已有发布命令。
+tasks.register('compatJar') { dependsOn 'hpsCompatJar' }

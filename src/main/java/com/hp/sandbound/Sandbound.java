@@ -15,10 +15,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModList;
-import com.hp.atumloader.OriginalArchive;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.loading.FMLEnvironment;
-import net.minecraftforge.fml.loading.FMLPaths;
 import net.minecraftforge.event.AddPackFindersEvent;
 import net.minecraftforge.registries.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
@@ -42,10 +40,10 @@ public final class Sandbound {
         boolean client = FMLEnvironment.dist.isClient();
         Map<String, byte[]> original;
         try {
-            original = OriginalArchive.open(FMLPaths.MODSDIR.get(), client);
+            original = AtumResources.load(client);
         } catch (IOException error) {
             throw new IllegalStateException(
-                    "Atum Modern Compatibility requires the unmodified mods/" + OriginalArchive.NAME
+                    "Atum Modern Compatibility requires the unmodified mods/Atum-1.16.5-2.2.12.jar"
                             + " from CurseForge file 3990329 on both sides. 请将指定原包放入客户端和服务端的 mods 根目录。", error);
         }
         TempleMobs.names(original.get("assets/atum/lang/en_us.json"));
