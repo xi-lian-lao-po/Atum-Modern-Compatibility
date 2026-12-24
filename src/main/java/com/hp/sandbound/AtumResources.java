@@ -9,7 +9,7 @@ import java.util.HashMap;
 import java.util.HexFormat;
 import java.util.Map;
 import java.util.regex.Pattern;
-import org.hp.hpslib.archive.addon_atum_modern_compat.OriginalArchive;
+import org.hp.hpslib.archive.OriginalArchive;
 
 final class AtumResources {
     private static final String ASSETS = "assets/atum/";
@@ -23,7 +23,7 @@ final class AtumResources {
 
     static Map<String, byte[]> load(boolean client) throws IOException {
         var contents = new HashMap<String, byte[]>();
-        try (var original = OriginalArchive.open("atum")) {
+        try (var original = OriginalArchive.open(Sandbound.MOD_ID, "atum")) {
             for (String path : original.list("")) {
                 if (included(path, client)) contents.put(path, original.read(path));
             }

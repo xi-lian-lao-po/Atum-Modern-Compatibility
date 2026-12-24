@@ -46,31 +46,17 @@ tasks.named('jar', Jar) {
     finalizedBy 'reobfJar'
 }
 
-// 使用 HPSlib 1.10.0 随附的构建工具，发行包包含独立的发现服务与资源读取接口。
+// 附属仅生成发现入口及规则，公共实现由玩家安装的 HPSlib 提供。
 def hpsSdk = file(providers.gradleProperty('hpslibDir').orElse('../../../../HPSlib/1201-forge-HPSlib').get())
-def hpsScript = new File(hpsSdk, 'dependency-bootstrap.gradle')
-if (!hpsScript.isFile()) {
-    throw new GradleException('请用 -PhpslibDir 指定 HPSlib 1.10.0 Forge 1.20.1 构建工具目录，详见 README.md')
-}
-apply from: hpsScript
+def hpsJar = file(findProperty('hpslibJar') ?: new File(hpsSdk, 'build/libs/hpslib-1.20.1-forge-1.11.0.jar'))
+if (!hpsJar.isFile()) throw new GradleException('请用 -PhpslibJar 指定 Forge 1.20.1 的 HPSlib 1.11.0 或兼容版本')
+dependencies { compileOnly files(hpsJar) }
+apply from: new File(hpsSdk, 'dependency-bootstrap.gradle')
 hpsModExclusion(
         target: 'atum',
         marker: 'com/teammetallurgy/atum/Atum.class',
+        requiredFile: 'Atum-1.16.5-2.2.12.jar',
         sha256: 'b06ef313f1759c04a28587ceecf8c6d838ac079be55b1a89ad9aa8a58907079f'
 )
 
-// 原包缺失必须报错。只注册一处定位器，校验后委托 HPSlib 扫描。
-sourceSets.hpsBootstrap.java.srcDir 'src/bootstrap/java'
-tasks.named('processHpsBootstrapResources') {
-    filesMatching('META-INF/services/net.minecraftforge.forgespi.locating.IModLocator') {
-        filter { String line ->
-            if (line != "org.hp.hpslib.bootstrap.addon_${mod_id}.ArchiveLocator") {
-                throw new GradleException('请核对 HPSlib 1.10.0 发现服务入口')
-            }
-            'com.hp.atumloader.AtumLocator'
-        }
-    }
-}
-
-// 保留已有发布命令。
 tasks.register('compatJar') { dependsOn 'hpsCompatJar' }
